@@ -1,0 +1,1 @@
+Screenshots for libretro/retroarch-joypad-autoconfig#1349, taken on the Android TV emulator (API 34) with a RetroArch master debug build and `vpad.c`, which creates a uinput device named "SHIELD Virtual Controller" (the shell user may open /dev/uinput, no root needed). Not for merging.
